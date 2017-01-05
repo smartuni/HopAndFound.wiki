@@ -23,6 +23,10 @@ The display of the monitor is the Nokia pcd8544.
 * **localization request:**     Sent to the nodes to determine which nodes are in range.
 * **localization reply:**       Answer to the localization request to confirm node is in range.
 * **call for help:**            Sent by the monitored item and forwarded by the nodes. Contains information about the whereabouts of the monitored item.
+* **update:**                   Function for filling and updating the routing table of the routing protocol.
+* **bind:**                     Sent from monitored item to monitor to convey monitored items IP address.
+* **bind ack:**                 Reply from monitor to monitored item to acknowledge bind.
+* **localization reply route:** Sent from node to monitored item to convey the route to the monitor.
 
 ## I/O ##
 
